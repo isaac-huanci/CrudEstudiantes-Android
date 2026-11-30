@@ -53,7 +53,12 @@ app/src/main/java/edu/pe/idat/crudestudiantes/
 
 ## Capturas de pantalla
 
-*(próximamente)*
+<p align="center">
+  <img src="login.png" width="200" alt="Login">
+  <img src="registro.png" width="200" alt="Registro">
+  <img src="lista.png" width="200" alt="Lista de estudiantes">
+  <img src="formulario.png" width="200" alt="Formulario">
+</p>
 
 ## Autor
 
